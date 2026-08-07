@@ -1,0 +1,37 @@
+.calculadora {
+    width: 350px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #aaa;
+  }
+  
+  
+  h1 {
+    text-align: center;
+  }
+  
+  
+  input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+  }
+  
+  
+  .botoes {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  
+  button {
+    width: 60px;
+    height: 40px;
+    cursor: pointer;
+  }
+  
+  
+  h2 {
+    text-align: center;
+  }
